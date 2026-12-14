@@ -23,8 +23,9 @@ Hi! I'm **ash**, a passionate reverse engineer and cybersecurity enthusiast. Her
 ## Vulnerability researcher 
 
 author of: 
-CVE-2026-28214
-GHSA-xw5v-mhq7-h2w7
+
+- CVE-2026-28214
+- GHSA-xw5v-mhq7-h2w7
 
 
 ### Tech Stack
